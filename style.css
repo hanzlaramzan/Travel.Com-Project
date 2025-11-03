@@ -1,0 +1,278 @@
+@import url("https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Miniver&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,500;0,600;1,100;1,300&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 50px;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.navbar {
+  font-size: 18px;
+  background: #f5e9ee;
+  background: radial-gradient(
+    circle,
+    rgba(245, 233, 238, 1) 0%,
+    rgba(148, 187, 233, 1) 100%
+  );
+}
+
+.navbar .navbar-brand {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: white;
+  border-radius: 5px;
+  background-color: #ff6347;
+}
+
+/* home section */
+.home-section {
+  width: 100%;
+  height: 100vh;
+  background-image: url(./Images/home1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.row #never {
+  font-family: "Urbanist", sans-serif;
+}
+
+.row #exploring {
+  font-size: 50px;
+  color: green;
+}
+
+.row p {
+  font-weight: 450;
+  color: black;
+}
+
+.get {
+  width: 150px;
+  height: 45px;
+  border: 0.2rem solid black;
+  color: black;
+  cursor: pointer;
+  border-radius: 40px;
+  background: none;
+}
+
+.get:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Adventures section */
+.adventures {
+  width: 100%;
+  height: 100vh;
+  font-family: "Urbanist", sans-serif;
+}
+
+.adventures #adventure-text {
+  margin-top: 80px;
+}
+
+.adventures .adventure-para {
+  font-weight: 400px;
+}
+
+.adventures #card1 {
+  margin-top: 100px;
+  height: 500px;
+}
+
+.adventures #card2 {
+  margin-top: 100px;
+}
+
+.adventures #card3 {
+  margin-top: 100px;
+}
+
+.row img {
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+    rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.row h3 {
+  font-size: 2rem;
+  background: linear-gradient(to right, #2545fc, #0de3eb, #100a2e, #eedd44);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+
+.row .read {
+  width: 150px;
+  height: 45px;
+  border: 0.2rem solid black;
+  color: black;
+  cursor: pointer;
+  border-radius: 40px;
+  background: none;
+}
+
+.row .read:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Popular Section */
+.popular-section {
+  width: 100%;
+  height: 200vh;
+  background-color: rgb(230, 224, 224);
+}
+
+.popular-section #popular-text {
+  margin-top: 80px;
+}
+
+.popular-section img {
+  width: 370px;
+  margin-left: 14px;
+  margin-top: 10px;
+  border-radius: 7px;
+}
+
+.row {
+  height: 600px;
+}
+
+.row .card-img-top {
+  height: 227px;
+}
+
+.row .card-text {
+  font-weight: 400;
+}
+
+.row .rupees {
+  color: green;
+  font-size: 20px;
+}
+
+.row .explore-now {
+  width: 150px;
+  height: 45px;
+  border: 0.2rem solid black;
+  color: black;
+  cursor: pointer;
+  border-radius: 40px;
+  background: none;
+  padding: 8px 18px;
+  text-decoration: none;
+}
+
+.row .card {
+  background-color: white;
+  border: 3px solid black;
+}
+
+.row .card:hover {
+  background: #10221b;
+}
+
+.row .card:hover .card-title {
+  color: white;
+}
+
+.row .card:hover .card-text {
+  color: white;
+}
+
+.row .card:hover .rupees {
+  color: rgb(5, 116, 5);
+}
+
+.row .card:hover .explore-now {
+  color: white;
+  border-color: white;
+}
+
+/* Contact us styling */
+
+.contact-section {
+  width: 100%;
+  height: 100vh;
+}
+
+.row .contact-us {
+  height: 500px;
+  margin-top: 170px;
+  box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px,
+    rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+  border-radius: 7px;
+}
+
+.contact-us .title {
+  color: green;
+  font-size: 30px;
+  font-weight: b old;
+}
+
+.contact-us .send-btn {
+  border: 1px solid green;
+  border-radius: 20px;
+  font-size: 15px;
+  background-color: white;
+  padding: 10px 25px;
+  font-weight: bold;
+}
+
+.send-btn img {
+  height: 16px;
+}
+
+/* footer section */
+.footer-section {
+  width: 100%;
+  background-image: url("./Images/footer.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 7px;
+}
+
+.footer-section .row {
+  margin-top: 90px;
+}
+
+.row .boxes {
+  text-align: center;
+  margin-top: 100px;
+}
+.boxes h2 {
+  font-size: 34px;
+}
+
+.row li {
+  margin-top: 15px;
+}
+
+.list-text .list-link:hover {
+  color: green;
+}
+
+.credit {
+  font-size: 20px;
+  font-weight: bold;
+}
